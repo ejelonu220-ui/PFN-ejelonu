@@ -1,0 +1,83 @@
+[0.000000] (-) TimerEvent: {}
+[0.000312] (-) JobUnselected: {'identifier': 'agilex_scout'}
+[0.000520] (-) JobUnselected: {'identifier': 'aws_robomaker_small_warehouse_world'}
+[0.000908] (-) JobUnselected: {'identifier': 'nav2_bringup_custom'}
+[0.001163] (-) JobUnselected: {'identifier': 'potential_field_controller'}
+[0.001207] (-) JobUnselected: {'identifier': 'scout_nav2'}
+[0.001239] (potential_field_planner) JobQueued: {'identifier': 'potential_field_planner', 'dependencies': OrderedDict()}
+[0.001272] (potential_field_planner) JobStarted: {'identifier': 'potential_field_planner'}
+[0.007673] (potential_field_planner) JobProgress: {'identifier': 'potential_field_planner', 'progress': 'cmake'}
+[0.008318] (potential_field_planner) JobProgress: {'identifier': 'potential_field_planner', 'progress': 'build'}
+[0.009075] (potential_field_planner) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ee1g22/ros2_ws/build/potential_field_planner', '--', '-j24', '-l24'], 'cwd': '/home/ee1g22/ros2_ws/build/potential_field_planner', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'ee1g22'), ('SHLVL', '1'), ('LIBGL_ALWAYS_SOFTWARE', '1'), ('LD_LIBRARY_PATH', '/home/ee1g22/ros2_ws/install/potential_field_planner/lib:/home/ee1g22/ros2_ws/install/potential_field_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/opt/openvdb_vendor/lib:/opt/ros/humble/lib'), ('HOME', '/home/ee1g22'), ('OLDPWD', '/home/ee1g22'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ee1g22/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ee1g22'), ('NAME', 'JFB16-R1003-W66'), ('WSL_INTEROP', '/run/WSL/10035_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Program Files (x86)/VMware/VMware Workstation/bin/:/mnt/c/Apps/Python315/Scripts/:/mnt/c/Apps/Python315/:/mnt/c/Program Files/Microsoft SDKs/Azure/CLI2/wbin:/mnt/c/Program Files/Amazon Corretto/jdk21.0.4_7/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/bin:/mnt/c/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v12.6/libnvvp:/mnt/c/WINDOWS/CCM/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/WINDOWS/system32/config/systemprofile/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/gs/gs10.03.0/bin:/mnt/c/Program Files/MiKTeX/miktex/bin/x64/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin/:/mnt/c/Program Files/IVI Foundation/VISA/Win64/Bin/:/mnt/c/Program Files (x86)/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/IVI Foundation/IVI/Bin/:/mnt/c/Program Files/NVIDIA Corporation/Nsight Compute 2024.3.0/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA NvDLISR:/mnt/c/Program Files (x86)/Windows Kits/8.1/Windows Performance Toolkit/:/mnt/c/Program Files (x86)/IVI Foundation/VISA/WinNT/Bin:/mnt/c/Program Files/MATLAB 2024a/runtime/win64:/mnt/c/Program Files/MATLAB 2024a/bin:/mnt/c/msys64/mingw64/bin:/mnt/c/msys64/usr/bin:/mnt/c/Program Files (x86)/Lua/5.1/:/mnt/c/Program Files (x86)/Lua/5.1/clibs/:/mnt/c/Program Files/Microsoft SQL Server/150/Tools/Binn/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/rtools42/usr/bin:/mnt/c/Program Files/SourceGear/Common/DiffMerge/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/gs/gs10.05.1/bin:/mnt/c/rtools45/usr/bin:/mnt/c/Program Files/Microsoft/Azure Functions Core Tools/:/mnt/c/Program Files/MATLAB/2025a/bin:/mnt/c/Program Files (x86)/National Instruments/Shared/LabVIEW CLI:/mnt/c/Program Files/Wolfram Research/WolframScript/:/mnt/c/Program Files/Git/cmd:/mnt/c/Users/ee1g22/AppData/Local/Microsoft/WindowsApps:/snap/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/ee1g22/ros2_ws/install/scout_nav2:/home/ee1g22/ros2_ws/install/potential_field_planner:/home/ee1g22/ros2_ws/install/potential_field_controller:/home/ee1g22/ros2_ws/install/nav2_bringup_custom:/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world:/home/ee1g22/ros2_ws/install/agilex_scout:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('IGN_GAZEBO_RESOURCE_PATH', '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/worlds:/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/models'), ('PWD', '/home/ee1g22/ros2_ws/build/potential_field_planner'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/ee1g22/ros2_ws/install/scout_nav2:/home/ee1g22/ros2_ws/install/potential_field_planner:/home/ee1g22/ros2_ws/install/potential_field_controller:/home/ee1g22/ros2_ws/install/nav2_bringup_custom:/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world:/home/ee1g22/ros2_ws/install/agilex_scout:/opt/ros/humble'), ('WSLENV', '')]), 'shell': False}
+[0.057926] (potential_field_planner) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target potential_field_planner\x1b[0m\n'}
+[0.078649] (potential_field_planner) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/potential_field_planner.dir/src/potential_field_controller.cpp.o\x1b[0m\n'}
+[0.099922] (-) TimerEvent: {}
+[0.200364] (-) TimerEvent: {}
+[0.300726] (-) TimerEvent: {}
+[0.401254] (-) TimerEvent: {}
+[0.503648] (-) TimerEvent: {}
+[0.603979] (-) TimerEvent: {}
+[0.704287] (-) TimerEvent: {}
+[0.804666] (-) TimerEvent: {}
+[0.905043] (-) TimerEvent: {}
+[1.005334] (-) TimerEvent: {}
+[1.106168] (-) TimerEvent: {}
+[1.206501] (-) TimerEvent: {}
+[1.306916] (-) TimerEvent: {}
+[1.407221] (-) TimerEvent: {}
+[1.508901] (-) TimerEvent: {}
+[1.609170] (-) TimerEvent: {}
+[1.709449] (-) TimerEvent: {}
+[1.809721] (-) TimerEvent: {}
+[1.909969] (-) TimerEvent: {}
+[2.010305] (-) TimerEvent: {}
+[2.110871] (-) TimerEvent: {}
+[2.211193] (-) TimerEvent: {}
+[2.311504] (-) TimerEvent: {}
+[2.411897] (-) TimerEvent: {}
+[2.512220] (-) TimerEvent: {}
+[2.612649] (-) TimerEvent: {}
+[2.712907] (-) TimerEvent: {}
+[2.777467] (potential_field_planner) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:1\x1b[m\x1b[K:\n'}
+[2.777701] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:\x1b[m\x1b[K In constructor \xe2\x80\x98\x1b[01m\x1b[Kpotential_field_planner::PotentialFieldController::PotentialFieldController()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.777737] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:52:36:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kpotential_field_planner::PotentialFieldController::tf_buffer_\x1b[m\x1b[K\xe2\x80\x99 will be initialized after [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.777768] (potential_field_planner) StderrLine: {'line': b'   52 |   std::shared_ptr<tf2_ros::Buffer> \x1b[01;35m\x1b[Ktf_buffer_\x1b[m\x1b[K;\n'}
+[2.777795] (potential_field_planner) StderrLine: {'line': b'      |                                    \x1b[01;35m\x1b[K^~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.777819] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:50:50:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  \xe2\x80\x98\x1b[01m\x1b[Kstd::shared_ptr<nav2_costmap_2d::Costmap2DROS> potential_field_planner::PotentialFieldController::costmap_ros_\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.777846] (potential_field_planner) StderrLine: {'line': b'   50 |   std::shared_ptr<nav2_costmap_2d::Costmap2DROS> \x1b[01;35m\x1b[Kcostmap_ros_\x1b[m\x1b[K;\n'}
+[2.777870] (potential_field_planner) StderrLine: {'line': b'      |                                                  \x1b[01;35m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.777892] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:9:1:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K  when initialized here [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder\x07-Wreorder\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.777916] (potential_field_planner) StderrLine: {'line': b'    9 | \x1b[01;35m\x1b[KPotentialFieldController\x1b[m\x1b[K::PotentialFieldController()\n'}
+[2.777939] (potential_field_planner) StderrLine: {'line': b'      | \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.785291] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid potential_field_planner::PotentialFieldController::getCostAndGradient(double, double, double&, double&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.785567] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:121:12:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused variable \xe2\x80\x98\x1b[01m\x1b[Kcost_map_res\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable\x07-Wunused-variable\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.785660] (potential_field_planner) StderrLine: {'line': b'  121 |     double \x1b[01;35m\x1b[Kcost_map_res\x1b[m\x1b[K = costmap_->getResolution();\n'}
+[2.785933] (potential_field_planner) StderrLine: {'line': b'      |            \x1b[01;35m\x1b[K^~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.798855] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual geometry_msgs::msg::TwistStamped potential_field_planner::PotentialFieldController::computeVelocityCommands(const PoseStamped&, const Twist&, nav2_core::GoalChecker*)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.799008] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:309:46:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[KcalculatePathFollowingForce\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.799042] (potential_field_planner) StderrLine: {'line': b'  309 |   geometry_msgs::msg::Vector3 attractive_f = \x1b[01;31m\x1b[KcalculatePathFollowingForce\x1b[m\x1b[K(pose, yaw);\n'}
+[2.799069] (potential_field_planner) StderrLine: {'line': b'      |                                              \x1b[01;31m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.804347] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:374:3:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kcmd_vel\x1b[m\x1b[K\xe2\x80\x99 was not declared in this scope\n'}
+[2.804651] (potential_field_planner) StderrLine: {'line': b'  374 |   \x1b[01;31m\x1b[Kcmd_vel\x1b[m\x1b[K.twist.linear.x = final_linear_vel;\n'}
+[2.804735] (potential_field_planner) StderrLine: {'line': b'      |   \x1b[01;31m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[2.804798] (potential_field_planner) StderrLine: {'line': b'\x1b[01m\x1b[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:302:37:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kunused parameter \xe2\x80\x98\x1b[01m\x1b[Kvelocity\x1b[m\x1b[K\xe2\x80\x99 [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter\x07-Wunused-parameter\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.804863] (potential_field_planner) StderrLine: {'line': b'  302 |   \x1b[01;35m\x1b[Kconst geometry_msgs::msg::Twist & velocity\x1b[m\x1b[K,\n'}
+[2.804929] (potential_field_planner) StderrLine: {'line': b'      |   \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~\x1b[m\x1b[K\n'}
+[2.813036] (-) TimerEvent: {}
+[2.913434] (-) TimerEvent: {}
+[3.013704] (-) TimerEvent: {}
+[3.113976] (-) TimerEvent: {}
+[3.214243] (-) TimerEvent: {}
+[3.315351] (-) TimerEvent: {}
+[3.415868] (-) TimerEvent: {}
+[3.516157] (-) TimerEvent: {}
+[3.616417] (-) TimerEvent: {}
+[3.717917] (-) TimerEvent: {}
+[3.818286] (-) TimerEvent: {}
+[3.918560] (-) TimerEvent: {}
+[3.973052] (potential_field_planner) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/potential_field_planner.dir/build.make:76: CMakeFiles/potential_field_planner.dir/src/potential_field_controller.cpp.o] Error 1\n'}
+[3.973308] (potential_field_planner) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/potential_field_planner.dir/all] Error 2\n'}
+[3.973554] (potential_field_planner) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[3.976314] (potential_field_planner) CommandEnded: {'returncode': 2}
+[3.986193] (potential_field_planner) JobEnded: {'identifier': 'potential_field_planner', 'rc': 2}
+[3.996825] (-) EventReactorShutdown: {}

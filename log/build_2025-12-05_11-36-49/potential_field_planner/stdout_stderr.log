@@ -1,0 +1,58 @@
+[35m[1mConsolidate compiler generated dependencies of target potential_field_planner[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/potential_field_planner.dir/src/potential_field_controller.cpp.o[0m
+In file included from [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:1[m[K:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:[m[K In constructor ‘[01m[Kpotential_field_planner::PotentialFieldController::PotentialFieldController()[m[K’:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:52:36:[m[K [01;35m[Kwarning: [m[K‘[01m[Kpotential_field_planner::PotentialFieldController::tf_buffer_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   52 |   std::shared_ptr<tf2_ros::Buffer> [01;35m[Ktf_buffer_[m[K;
+      |                                    [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:50:50:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::shared_ptr<nav2_costmap_2d::Costmap2DROS> potential_field_planner::PotentialFieldController::costmap_ros_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   50 |   std::shared_ptr<nav2_costmap_2d::Costmap2DROS> [01;35m[Kcostmap_ros_[m[K;
+      |                                                  [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:7:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+    7 | [01;35m[KPotentialFieldController[m[K::PotentialFieldController()
+      | [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvirtual void potential_field_planner::PotentialFieldController::setSpeedLimit(const double&, const bool&)[m[K’:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:81:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kspeed_limit[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   81 | void PotentialFieldController::setSpeedLimit([01;35m[Kconst double & speed_limit[m[K, const bool & percentage)
+      |                                              [01;35m[K~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:81:87:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpercentage[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   81 | void PotentialFieldController::setSpeedLimit(const double & speed_limit, [01;35m[Kconst bool & percentage[m[K)
+      |                                                                          [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvoid potential_field_planner::PotentialFieldController::getCostAndGradient(double, double, double&, double&)[m[K’:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:111:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmax_cost_diff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  111 |     int [01;35m[Kmax_cost_diff[m[K = 0;
+      |         [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:112:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmax_diff_wx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  112 |     double [01;35m[Kmax_diff_wx[m[K = 0.0;
+      |            [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:113:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kmax_diff_wy[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  113 |     double [01;35m[Kmax_diff_wy[m[K = 0.0;
+      |            [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvirtual geometry_msgs::msg::TwistStamped potential_field_planner::PotentialFieldController::computeVelocityCommands(const PoseStamped&, const Twist&, nav2_core::GoalChecker*)[m[K’:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:191:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kvelocity[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  191 |   [01;35m[Kconst geometry_msgs::msg::Twist & velocity[m[K,
+      |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[100%] [32m[1mLinking CXX shared library libpotential_field_planner.so[0m
+[100%] Built target potential_field_planner
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner//plugin.xml
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/plugin.xml
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/ament_index/resource_index/package_run_dependencies/potential_field_planner
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/ament_index/resource_index/parent_prefix_path/potential_field_planner
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/environment/path.sh
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/environment/path.dsv
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/local_setup.bash
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/local_setup.sh
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/local_setup.zsh
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/local_setup.dsv
+-- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.dsv
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/ament_index/resource_index/packages/potential_field_planner
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/ament_index/resource_index/nav2_core__pluginlib__plugin/potential_field_planner
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/cmake/potential_field_plannerConfig.cmake
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/cmake/potential_field_plannerConfig-version.cmake
+-- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.xml
+-- Installing: /home/ee1g22/ros2_ws/install/potential_field_planner/lib/libpotential_field_planner.so
+-- Set runtime path of "/home/ee1g22/ros2_ws/install/potential_field_planner/lib/libpotential_field_planner.so" to ""

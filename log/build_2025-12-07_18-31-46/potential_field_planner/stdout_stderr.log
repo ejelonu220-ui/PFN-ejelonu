@@ -1,0 +1,30 @@
+[35m[1mConsolidate compiler generated dependencies of target potential_field_planner[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/potential_field_planner.dir/src/potential_field_controller.cpp.o[0m
+In file included from [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:1[m[K:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:[m[K In constructor ‘[01m[Kpotential_field_planner::PotentialFieldController::PotentialFieldController()[m[K’:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:52:36:[m[K [01;35m[Kwarning: [m[K‘[01m[Kpotential_field_planner::PotentialFieldController::tf_buffer_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   52 |   std::shared_ptr<tf2_ros::Buffer> [01;35m[Ktf_buffer_[m[K;
+      |                                    [01;35m[K^~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:50:50:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::shared_ptr<nav2_costmap_2d::Costmap2DROS> potential_field_planner::PotentialFieldController::costmap_ros_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   50 |   std::shared_ptr<nav2_costmap_2d::Costmap2DROS> [01;35m[Kcostmap_ros_[m[K;
+      |                                                  [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:9:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+    9 | [01;35m[KPotentialFieldController[m[K::PotentialFieldController()
+      | [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvoid potential_field_planner::PotentialFieldController::getCostAndGradient(double, double, double&, double&)[m[K’:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:121:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcost_map_res[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  121 |     double [01;35m[Kcost_map_res[m[K = costmap_->getResolution();
+      |            [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvirtual geometry_msgs::msg::TwistStamped potential_field_planner::PotentialFieldController::computeVelocityCommands(const PoseStamped&, const Twist&, nav2_core::GoalChecker*)[m[K’:
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:309:46:[m[K [01;31m[Kerror: [m[K‘[01m[KcalculatePathFollowingForce[m[K’ was not declared in this scope
+  309 |   geometry_msgs::msg::Vector3 attractive_f = [01;31m[KcalculatePathFollowingForce[m[K(pose, yaw);
+      |                                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:374:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmd_vel[m[K’ was not declared in this scope
+  374 |   [01;31m[Kcmd_vel[m[K.twist.linear.x = final_linear_vel;
+      |   [01;31m[K^~~~~~~[m[K
+[01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:302:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kvelocity[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  302 |   [01;35m[Kconst geometry_msgs::msg::Twist & velocity[m[K,
+      |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/potential_field_planner.dir/build.make:76: CMakeFiles/potential_field_planner.dir/src/potential_field_controller.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/potential_field_planner.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

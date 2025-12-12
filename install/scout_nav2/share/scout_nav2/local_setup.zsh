@@ -1,0 +1,1 @@
+/home/ee1g22/ros2_ws/build/scout_nav2/ament_cmake_environment_hooks/local_setup.zsh

@@ -1,0 +1,3 @@
+/home/ee1g22/ros2_ws/install/potential_field_controller/lib/libpotential_field_controller_plugin.so
+/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/cmake/potential_field_controllerExport.cmake
+/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/cmake/potential_field_controllerExport-noconfig.cmake

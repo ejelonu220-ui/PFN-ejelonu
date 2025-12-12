@@ -1,0 +1,86 @@
+[0.036s] Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/Old stuff/potential_field_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/potential_field_controller
+[0.416s] -- The C compiler identification is GNU 11.4.0
+[1.951s] -- The CXX compiler identification is GNU 11.4.0
+[2.940s] -- Detecting C compiler ABI info
+[3.446s] -- Detecting C compiler ABI info - done
+[3.453s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.453s] -- Detecting C compile features
+[3.453s] -- Detecting C compile features - done
+[3.456s] -- Detecting CXX compiler ABI info
+[3.873s] -- Detecting CXX compiler ABI info - done
+[3.881s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.881s] -- Detecting CXX compile features
+[3.881s] -- Detecting CXX compile features - done
+[3.883s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.022s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.083s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.111s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[4.706s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.712s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.725s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.749s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.772s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.847s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.851s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[8.459s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[10.787s] -- Found FastRTPS: /opt/ros/humble/include  
+[20.672s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[20.678s] -- Looking for pthread.h
+[21.098s] -- Looking for pthread.h - found
+[21.100s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[21.517s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[21.518s] -- Found Threads: TRUE  
+[21.569s] -- Found nav2_core: 1.1.20 (/opt/ros/humble/share/nav2_core/cmake)
+[21.969s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[21.969s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[27.171s] -- Configuring done
+[27.218s] -- Generating done
+[27.223s] -- Build files have been written to: /home/ee1g22/ros2_ws/build/potential_field_controller
+[27.236s] Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/Old stuff/potential_field_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/potential_field_controller
+[27.237s] Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/potential_field_controller -- -j24 -l24
+[27.281s] [ 50%] [32mBuilding CXX object CMakeFiles/potential_field_controller_plugin.dir/src/potential_field_controller.cpp.o[0m
+[30.255s] [01m[K/home/ee1g22/ros2_ws/Old stuff/potential_field_controller/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvirtual void potential_field_controller::PotentialFieldController::setSpeedLimit(const double&, const bool&)[m[K’:
+[30.255s] [01m[K/home/ee1g22/ros2_ws/Old stuff/potential_field_controller/src/potential_field_controller.cpp:57:18:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kspeed_limit[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[30.255s]    57 |   [01;35m[Kconst double & speed_limit[m[K, const bool & percentage)
+[30.255s]       |   [01;35m[K~~~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[30.255s] [01m[K/home/ee1g22/ros2_ws/Old stuff/potential_field_controller/src/potential_field_controller.cpp:57:44:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kpercentage[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[30.255s]    57 |   const double & speed_limit, [01;35m[Kconst bool & percentage[m[K)
+[30.255s]       |                               [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~[m[K
+[30.256s] [01m[K/home/ee1g22/ros2_ws/Old stuff/potential_field_controller/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvoid potential_field_controller::PotentialFieldController::computeAttractiveForce(const PoseStamped&, double&, double&)[m[K’:
+[30.256s] [01m[K/home/ee1g22/ros2_ws/Old stuff/potential_field_controller/src/potential_field_controller.cpp:114:10:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[30.256s]   114 |   double [01;35m[Kdist[m[K = std::hypot(dx, dy);
+[30.256s]       |          [01;35m[K^~~~[m[K
+[31.894s] [100%] [32m[1mLinking CXX shared library libpotential_field_controller_plugin.so[0m
+[32.462s] [100%] Built target potential_field_controller_plugin
+[32.471s] Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/potential_field_controller -- -j24 -l24
+[32.473s] Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/potential_field_controller
+[32.479s] -- Install configuration: ""
+[32.479s] -- Execute custom install script
+[32.480s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/include/potential_field_controller/potential_field_controller.hpp
+[32.489s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/plugins/potential_field_controller_plugin.xml
+[32.496s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/plugins/potential_field_controller_plugin.xml
+[32.497s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/environment/library_path.sh
+[32.506s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/environment/library_path.dsv
+[32.514s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/ament_index/resource_index/package_run_dependencies/potential_field_controller
+[32.522s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/ament_index/resource_index/parent_prefix_path/potential_field_controller
+[32.529s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/environment/ament_prefix_path.sh
+[32.536s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/environment/ament_prefix_path.dsv
+[32.546s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/environment/path.sh
+[32.553s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/environment/path.dsv
+[32.561s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/local_setup.bash
+[32.568s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/local_setup.sh
+[32.574s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/local_setup.zsh
+[32.582s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/local_setup.dsv
+[32.591s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.dsv
+[32.599s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/ament_index/resource_index/packages/potential_field_controller
+[32.609s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/ament_index/resource_index/nav2_core__pluginlib__plugin/potential_field_controller
+[32.617s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/cmake/ament_cmake_export_targets-extras.cmake
+[32.625s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+[32.632s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/cmake/potential_field_controllerConfig.cmake
+[32.639s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/cmake/potential_field_controllerConfig-version.cmake
+[32.648s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.xml
+[32.655s] -- Installing: /home/ee1g22/ros2_ws/install/potential_field_controller/lib/libpotential_field_controller_plugin.so
+[32.656s] -- Set runtime path of "/home/ee1g22/ros2_ws/install/potential_field_controller/lib/libpotential_field_controller_plugin.so" to ""
+[32.656s] -- Installing: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/cmake/potential_field_controllerExport.cmake
+[32.656s] -- Installing: /home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/cmake/potential_field_controllerExport-noconfig.cmake
+[32.658s] Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/potential_field_controller

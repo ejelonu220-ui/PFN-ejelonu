@@ -1,0 +1,63 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'copyright' to check source files copyright and LICENSE
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/ee1g22/ros2_ws/build/agilex_scout
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/1_Link.STL
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/2_Link.STL
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/3_Link.STL
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/4_Link.STL
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/mobile_robot_base_link.dae
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/scout_mini_base_link.STL
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/scout_mini_base_link.dae
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/wheel.dae
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/wheel_type1.dae
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/wheel_type2.dae
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/sensors/laser_link.stl
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/launch/scout_robot_lidar.launch.py
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/launch/simulate_control_gazebo.launch.py
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/mobile_robot/scout_v2.gazebo
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/mobile_robot/scout_v2.urdf.xacro
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/mobile_robot/scout_wheel_type1.xacro
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/mobile_robot/scout_wheel_type2.xacro
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/robot.urdf.xacro
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/sensors/os1.urdf
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/rviz/model_display.rviz
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/rviz/real_scout_display.rviz
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/config/ros2_gz_bridge_config.yaml
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/ament_index/resource_index/package_run_dependencies/agilex_scout
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/ament_index/resource_index/parent_prefix_path/agilex_scout
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/environment/ament_prefix_path.sh
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/environment/ament_prefix_path.dsv
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/environment/path.sh
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/environment/path.dsv
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/local_setup.bash
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/local_setup.sh
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/local_setup.zsh
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/local_setup.dsv
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.dsv
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/ament_index/resource_index/packages/agilex_scout
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/cmake/agilex_scoutConfig.cmake
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/cmake/agilex_scoutConfig-version.cmake
+-- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.xml

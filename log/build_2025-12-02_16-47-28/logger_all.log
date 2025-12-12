@@ -1,0 +1,551 @@
+[0.433s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.433s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7f70fb751b10>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f70fb751420>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f70fb751420>>, mixin_verb=('build',))
+[-1.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[-1.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[-1.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[-1.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[-1.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[-1.909s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[-1.909s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ee1g22/ros2_ws'
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[-1.909s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extensions ['ignore', 'ignore_ament_install']
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extension 'ignore'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extension 'ignore_ament_install'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extensions ['colcon_pkg']
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extension 'colcon_pkg'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extensions ['colcon_meta']
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extension 'colcon_meta'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extensions ['ros']
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extension 'ros'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extensions ['cmake', 'python']
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extension 'cmake'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extension 'python'
+[-1.901s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extensions ['python_setup_py']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff) by extension 'python_setup_py'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extensions ['ignore', 'ignore_ament_install']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extension 'ignore'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extension 'ignore_ament_install'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extensions ['colcon_pkg']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extension 'colcon_pkg'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extensions ['colcon_meta']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extension 'colcon_meta'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extensions ['ros']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extension 'ros'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extensions ['cmake', 'python']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extension 'cmake'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extension 'python'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extensions ['python_setup_py']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/Scout-Nav2-PF-Controller) by extension 'python_setup_py'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extensions ['ignore', 'ignore_ament_install']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extension 'ignore'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extension 'ignore_ament_install'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extensions ['colcon_pkg']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extension 'colcon_pkg'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extensions ['colcon_meta']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extension 'colcon_meta'
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extensions ['ros']
+[-1.900s] Level 1:colcon.colcon_core.package_identification:_identify(Old stuff/potential_field_controller) by extension 'ros'
+[-1.897s] DEBUG:colcon.colcon_core.package_identification:Package 'Old stuff/potential_field_controller' with type 'ros.ament_cmake' and name 'potential_field_controller'
+[-1.897s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[-1.897s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[-1.897s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[-1.897s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[-1.897s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[-1.897s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extensions ['ignore', 'ignore_ament_install']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extension 'ignore'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extension 'ignore_ament_install'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extensions ['colcon_pkg']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extension 'colcon_pkg'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extensions ['colcon_meta']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extension 'colcon_meta'
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extensions ['ros']
+[-1.896s] Level 1:colcon.colcon_core.package_identification:_identify(src/agilex_scout) by extension 'ros'
+[-1.895s] DEBUG:colcon.colcon_core.package_identification:Package 'src/agilex_scout' with type 'ros.ament_cmake' and name 'agilex_scout'
+[-1.895s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extensions ['ignore', 'ignore_ament_install']
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extension 'ignore'
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extension 'ignore_ament_install'
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extensions ['colcon_pkg']
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extension 'colcon_pkg'
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extensions ['colcon_meta']
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extension 'colcon_meta'
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extensions ['ros']
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/aws-robomaker-small-warehouse-world) by extension 'ros'
+[-1.894s] DEBUG:colcon.colcon_core.package_identification:Package 'src/aws-robomaker-small-warehouse-world' with type 'ros.ament_cmake' and name 'aws_robomaker_small_warehouse_world'
+[-1.894s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extensions ['ignore', 'ignore_ament_install']
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extension 'ignore'
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extension 'ignore_ament_install'
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extensions ['colcon_pkg']
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extension 'colcon_pkg'
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extensions ['colcon_meta']
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extension 'colcon_meta'
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extensions ['ros']
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_bringup) by extension 'ros'
+[-1.893s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nav2_bringup' with type 'ros.ament_cmake' and name 'nav2_bringup_custom'
+[-1.893s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extensions ['ignore', 'ignore_ament_install']
+[-1.892s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extension 'ignore'
+[-1.892s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extension 'ignore_ament_install'
+[-1.892s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extensions ['colcon_pkg']
+[-1.892s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extension 'colcon_pkg'
+[-1.892s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extensions ['colcon_meta']
+[-1.892s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extension 'colcon_meta'
+[-1.892s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extensions ['ros']
+[-1.892s] Level 1:colcon.colcon_core.package_identification:_identify(src/potential_field_planner) by extension 'ros'
+[-1.892s] DEBUG:colcon.colcon_core.package_identification:Package 'src/potential_field_planner' with type 'ros.ament_cmake' and name 'potential_field_planner'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extensions ['ignore', 'ignore_ament_install']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extension 'ignore'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extension 'ignore_ament_install'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extensions ['colcon_pkg']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extension 'colcon_pkg'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extensions ['colcon_meta']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extension 'colcon_meta'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extensions ['ros']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extension 'ros'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extensions ['cmake', 'python']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extension 'cmake'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extension 'python'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extensions ['python_setup_py']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2) by extension 'python_setup_py'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extensions ['ignore', 'ignore_ament_install']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extension 'ignore'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extension 'ignore_ament_install'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extensions ['colcon_pkg']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extension 'colcon_pkg'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extensions ['colcon_meta']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extension 'colcon_meta'
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extensions ['ros']
+[-1.891s] Level 1:colcon.colcon_core.package_identification:_identify(src/scout_nav2/scout_nav2) by extension 'ros'
+[-1.890s] DEBUG:colcon.colcon_core.package_identification:Package 'src/scout_nav2/scout_nav2' with type 'ros.ament_cmake' and name 'scout_nav2'
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extensions ['ignore', 'ignore_ament_install']
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extension 'ignore'
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extension 'ignore_ament_install'
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extensions ['colcon_pkg']
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extension 'colcon_pkg'
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extensions ['colcon_meta']
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extension 'colcon_meta'
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extensions ['ros']
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extension 'ros'
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extensions ['cmake', 'python']
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extension 'cmake'
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extension 'python'
+[-1.890s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extensions ['python_setup_py']
+[-1.889s] Level 1:colcon.colcon_core.package_identification:_identify(src/spatio_temporal_voxel_layer) by extension 'python_setup_py'
+[-1.889s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[-1.889s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[-1.889s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[-1.889s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[-1.889s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[-1.856s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[-1.856s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[-1.856s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ee1g22/ros2_ws/install/scout_nav2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ee1g22/ros2_ws/install/potential_field_planner' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ee1g22/ros2_ws/install/potential_field_controller' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ee1g22/ros2_ws/install/nav2_bringup_custom' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/ee1g22/ros2_ws/install/agilex_scout' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ee1g22/ros2_ws/install/nav2_bringup_custom' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ee1g22/ros2_ws/install/scout_nav2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ee1g22/ros2_ws/install/potential_field_planner' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ee1g22/ros2_ws/install/potential_field_controller' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[-1.855s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/ee1g22/ros2_ws/install/agilex_scout' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[-1.855s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/ee1g22/ros2_ws/install
+[-1.854s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 406 installed packages in /opt/ros/humble
+[-1.852s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'cmake_args' from command line to 'None'
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'cmake_target' from command line to 'None'
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'cmake_clean_cache' from command line to 'False'
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'cmake_clean_first' from command line to 'False'
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'cmake_force_configure' from command line to 'False'
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'ament_cmake_args' from command line to 'None'
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'catkin_cmake_args' from command line to 'None'
+[-1.812s] Level 5:colcon.colcon_core.verb:set package 'agilex_scout' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1.812s] DEBUG:colcon.colcon_core.verb:Building package 'agilex_scout' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ee1g22/ros2_ws/build/agilex_scout', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ee1g22/ros2_ws/install/agilex_scout', 'merge_install': False, 'path': '/home/ee1g22/ros2_ws/src/agilex_scout', 'symlink_install': True, 'test_result_base': None}
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'cmake_args' from command line to 'None'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'cmake_target' from command line to 'None'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'cmake_clean_cache' from command line to 'False'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'cmake_clean_first' from command line to 'False'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'cmake_force_configure' from command line to 'False'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'ament_cmake_args' from command line to 'None'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'catkin_cmake_args' from command line to 'None'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'aws_robomaker_small_warehouse_world' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1.811s] DEBUG:colcon.colcon_core.verb:Building package 'aws_robomaker_small_warehouse_world' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world', 'merge_install': False, 'path': '/home/ee1g22/ros2_ws/src/aws-robomaker-small-warehouse-world', 'symlink_install': True, 'test_result_base': None}
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'cmake_args' from command line to 'None'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'cmake_target' from command line to 'None'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'cmake_clean_cache' from command line to 'False'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'cmake_clean_first' from command line to 'False'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'cmake_force_configure' from command line to 'False'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'ament_cmake_args' from command line to 'None'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'catkin_cmake_args' from command line to 'None'
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'nav2_bringup_custom' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1.811s] DEBUG:colcon.colcon_core.verb:Building package 'nav2_bringup_custom' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ee1g22/ros2_ws/build/nav2_bringup_custom', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ee1g22/ros2_ws/install/nav2_bringup_custom', 'merge_install': False, 'path': '/home/ee1g22/ros2_ws/src/nav2_bringup', 'symlink_install': True, 'test_result_base': None}
+[-1.811s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'cmake_target' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'cmake_clean_first' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'cmake_force_configure' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'ament_cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1.810s] DEBUG:colcon.colcon_core.verb:Building package 'potential_field_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ee1g22/ros2_ws/build/potential_field_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ee1g22/ros2_ws/install/potential_field_controller', 'merge_install': False, 'path': '/home/ee1g22/ros2_ws/Old stuff/potential_field_controller', 'symlink_install': True, 'test_result_base': None}
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'cmake_target' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'cmake_clean_first' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'cmake_force_configure' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'ament_cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'potential_field_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1.810s] DEBUG:colcon.colcon_core.verb:Building package 'potential_field_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ee1g22/ros2_ws/build/potential_field_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ee1g22/ros2_ws/install/potential_field_planner', 'merge_install': False, 'path': '/home/ee1g22/ros2_ws/src/potential_field_planner', 'symlink_install': True, 'test_result_base': None}
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'cmake_target' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'cmake_clean_cache' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'cmake_clean_first' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'cmake_force_configure' from command line to 'False'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'ament_cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'catkin_cmake_args' from command line to 'None'
+[-1.810s] Level 5:colcon.colcon_core.verb:set package 'scout_nav2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1.810s] DEBUG:colcon.colcon_core.verb:Building package 'scout_nav2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ee1g22/ros2_ws/build/scout_nav2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ee1g22/ros2_ws/install/scout_nav2', 'merge_install': False, 'path': '/home/ee1g22/ros2_ws/src/scout_nav2/scout_nav2', 'symlink_install': True, 'test_result_base': None}
+[-1.810s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[-1.809s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[-1.809s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ee1g22/ros2_ws/src/agilex_scout' with build type 'ament_cmake'
+[-1.808s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ee1g22/ros2_ws/src/agilex_scout'
+[-1.806s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[-1.806s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1.806s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1.804s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ee1g22/ros2_ws/src/aws-robomaker-small-warehouse-world' with build type 'ament_cmake'
+[-1.803s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ee1g22/ros2_ws/src/aws-robomaker-small-warehouse-world'
+[-1.803s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1.803s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1.800s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ee1g22/ros2_ws/src/nav2_bringup' with build type 'ament_cmake'
+[-1.800s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ee1g22/ros2_ws/src/nav2_bringup'
+[-1.799s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1.799s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1.796s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ee1g22/ros2_ws/Old stuff/potential_field_controller' with build type 'ament_cmake'
+[-1.796s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ee1g22/ros2_ws/Old stuff/potential_field_controller'
+[-1.796s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1.796s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1.793s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ee1g22/ros2_ws/src/potential_field_planner' with build type 'ament_cmake'
+[-1.793s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ee1g22/ros2_ws/src/potential_field_planner'
+[-1.793s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1.793s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1.788s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ee1g22/ros2_ws/src/scout_nav2/scout_nav2' with build type 'ament_cmake'
+[-1.788s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ee1g22/ros2_ws/src/scout_nav2/scout_nav2'
+[-1.787s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1.787s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1.775s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/agilex_scout': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/agilex_scout -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/agilex_scout
+[-1.771s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/aws-robomaker-small-warehouse-world -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world
+[-1.768s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/nav2_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/nav2_bringup_custom
+[-1.760s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/Old stuff/potential_field_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/potential_field_controller
+[-1.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/potential_field_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/potential_field_planner
+[-1.747s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/scout_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/scout_nav2/scout_nav2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/scout_nav2
+[2.356s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/aws-robomaker-small-warehouse-world -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world
+[2.357s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world -- -j24 -l24
+[2.392s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world -- -j24 -l24
+[2.405s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world
+[3.075s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/agilex_scout' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/agilex_scout -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/agilex_scout
+[3.078s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/agilex_scout': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/agilex_scout -- -j24 -l24
+[3.113s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/agilex_scout' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/agilex_scout -- -j24 -l24
+[3.115s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/agilex_scout': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/agilex_scout
+[3.288s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/scout_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/scout_nav2/scout_nav2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/scout_nav2
+[3.289s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/scout_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/scout_nav2 -- -j24 -l24
+[3.323s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/scout_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/scout_nav2 -- -j24 -l24
+[3.326s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/scout_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/scout_nav2
+[3.437s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agilex_scout)
+[3.438s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/agilex_scout' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/agilex_scout
+[3.439s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout' for CMake module files
+[3.441s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout' for CMake config files
+[3.441s] Level 1:colcon.colcon_core.shell:create_environment_hook('agilex_scout', 'cmake_prefix_path')
+[3.442s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/hook/cmake_prefix_path.ps1'
+[3.442s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/hook/cmake_prefix_path.dsv'
+[3.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/hook/cmake_prefix_path.sh'
+[3.444s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout/bin'
+[3.444s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout/lib/pkgconfig/agilex_scout.pc'
+[3.444s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout/lib/python3.10/site-packages'
+[3.444s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout/bin'
+[3.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.ps1'
+[3.446s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.dsv'
+[3.446s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.sh'
+[3.447s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.bash'
+[3.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.zsh'
+[3.448s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/agilex_scout/share/colcon-core/packages/agilex_scout)
+[3.449s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(agilex_scout)
+[3.449s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout' for CMake module files
+[3.451s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout' for CMake config files
+[3.451s] Level 1:colcon.colcon_core.shell:create_environment_hook('agilex_scout', 'cmake_prefix_path')
+[3.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/hook/cmake_prefix_path.ps1'
+[3.452s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/hook/cmake_prefix_path.dsv'
+[3.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/hook/cmake_prefix_path.sh'
+[3.453s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout/bin'
+[3.453s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout/lib/pkgconfig/agilex_scout.pc'
+[3.453s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout/lib/python3.10/site-packages'
+[3.453s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/agilex_scout/bin'
+[3.453s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.ps1'
+[3.454s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.dsv'
+[3.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.sh'
+[3.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.bash'
+[3.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.zsh'
+[3.455s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/agilex_scout/share/colcon-core/packages/agilex_scout)
+[3.519s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aws_robomaker_small_warehouse_world)
+[3.519s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world' for CMake module files
+[3.520s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/aws_robomaker_small_warehouse_world
+[3.521s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world' for CMake config files
+[3.521s] Level 1:colcon.colcon_core.shell:create_environment_hook('aws_robomaker_small_warehouse_world', 'cmake_prefix_path')
+[3.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/hook/cmake_prefix_path.ps1'
+[3.523s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/hook/cmake_prefix_path.dsv'
+[3.523s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/hook/cmake_prefix_path.sh'
+[3.524s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/bin'
+[3.524s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/lib/pkgconfig/aws_robomaker_small_warehouse_world.pc'
+[3.524s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/lib/python3.10/site-packages'
+[3.524s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/bin'
+[3.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.ps1'
+[3.525s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.dsv'
+[3.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.sh'
+[3.526s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.bash'
+[3.527s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.zsh'
+[3.527s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/colcon-core/packages/aws_robomaker_small_warehouse_world)
+[3.528s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(aws_robomaker_small_warehouse_world)
+[3.528s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world' for CMake module files
+[3.528s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world' for CMake config files
+[3.528s] Level 1:colcon.colcon_core.shell:create_environment_hook('aws_robomaker_small_warehouse_world', 'cmake_prefix_path')
+[3.528s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/hook/cmake_prefix_path.ps1'
+[3.529s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/hook/cmake_prefix_path.dsv'
+[3.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/hook/cmake_prefix_path.sh'
+[3.530s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/bin'
+[3.530s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/lib/pkgconfig/aws_robomaker_small_warehouse_world.pc'
+[3.530s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/lib/python3.10/site-packages'
+[3.530s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/bin'
+[3.530s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.ps1'
+[3.531s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.dsv'
+[3.531s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.sh'
+[3.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.bash'
+[3.532s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/aws_robomaker_small_warehouse_world/package.zsh'
+[3.532s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/aws_robomaker_small_warehouse_world/share/colcon-core/packages/aws_robomaker_small_warehouse_world)
+[3.706s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(scout_nav2)
+[3.706s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/scout_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/scout_nav2
+[3.707s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2' for CMake module files
+[3.708s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2' for CMake config files
+[3.708s] Level 1:colcon.colcon_core.shell:create_environment_hook('scout_nav2', 'cmake_prefix_path')
+[3.708s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/hook/cmake_prefix_path.ps1'
+[3.709s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/hook/cmake_prefix_path.dsv'
+[3.710s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/hook/cmake_prefix_path.sh'
+[3.710s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2/bin'
+[3.710s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2/lib/pkgconfig/scout_nav2.pc'
+[3.710s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2/lib/python3.10/site-packages'
+[3.711s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2/bin'
+[3.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.ps1'
+[3.711s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.dsv'
+[3.711s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.sh'
+[3.712s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.bash'
+[3.712s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.zsh'
+[3.712s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/scout_nav2/share/colcon-core/packages/scout_nav2)
+[3.712s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(scout_nav2)
+[3.713s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2' for CMake module files
+[3.713s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2' for CMake config files
+[3.713s] Level 1:colcon.colcon_core.shell:create_environment_hook('scout_nav2', 'cmake_prefix_path')
+[3.713s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/hook/cmake_prefix_path.ps1'
+[3.713s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/hook/cmake_prefix_path.dsv'
+[3.714s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/hook/cmake_prefix_path.sh'
+[3.714s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2/bin'
+[3.714s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2/lib/pkgconfig/scout_nav2.pc'
+[3.714s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2/lib/python3.10/site-packages'
+[3.715s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/scout_nav2/bin'
+[3.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.ps1'
+[3.715s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.dsv'
+[3.716s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.sh'
+[3.716s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.bash'
+[3.716s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.zsh'
+[3.717s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/scout_nav2/share/colcon-core/packages/scout_nav2)
+[8.392s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/nav2_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/nav2_bringup_custom
+[8.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/nav2_bringup_custom -- -j24 -l24
+[8.427s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/nav2_bringup_custom -- -j24 -l24
+[8.428s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/nav2_bringup_custom
+[8.612s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_bringup_custom)
+[8.613s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom' for CMake module files
+[8.613s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/nav2_bringup_custom
+[8.614s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom' for CMake config files
+[8.614s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_bringup_custom', 'cmake_prefix_path')
+[8.614s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/hook/cmake_prefix_path.ps1'
+[8.615s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/hook/cmake_prefix_path.dsv'
+[8.615s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/hook/cmake_prefix_path.sh'
+[8.616s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/bin'
+[8.616s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/lib/pkgconfig/nav2_bringup_custom.pc'
+[8.616s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/lib/python3.10/site-packages'
+[8.616s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/bin'
+[8.616s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.ps1'
+[8.616s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.dsv'
+[8.617s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.sh'
+[8.617s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.bash'
+[8.617s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.zsh'
+[8.618s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/colcon-core/packages/nav2_bringup_custom)
+[8.619s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_bringup_custom)
+[8.619s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom' for CMake module files
+[8.619s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom' for CMake config files
+[8.620s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_bringup_custom', 'cmake_prefix_path')
+[8.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/hook/cmake_prefix_path.ps1'
+[8.620s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/hook/cmake_prefix_path.dsv'
+[8.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/hook/cmake_prefix_path.sh'
+[8.621s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/bin'
+[8.621s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/lib/pkgconfig/nav2_bringup_custom.pc'
+[8.621s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/lib/python3.10/site-packages'
+[8.621s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/bin'
+[8.622s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.ps1'
+[8.622s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.dsv'
+[8.622s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.sh'
+[8.622s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.bash'
+[8.623s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.zsh'
+[8.623s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/colcon-core/packages/nav2_bringup_custom)
+[11.246s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/potential_field_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/potential_field_planner
+[11.247s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/potential_field_planner -- -j24 -l24
+[17.043s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/potential_field_planner -- -j24 -l24
+[17.045s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/potential_field_planner
+[17.192s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(potential_field_planner)
+[17.192s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner' for CMake module files
+[17.193s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/potential_field_planner
+[17.193s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner' for CMake config files
+[17.194s] Level 1:colcon.colcon_core.shell:create_environment_hook('potential_field_planner', 'cmake_prefix_path')
+[17.194s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/cmake_prefix_path.ps1'
+[17.195s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/cmake_prefix_path.dsv'
+[17.195s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/cmake_prefix_path.sh'
+[17.196s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/lib'
+[17.196s] Level 1:colcon.colcon_core.shell:create_environment_hook('potential_field_planner', 'ld_library_path_lib')
+[17.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/ld_library_path_lib.ps1'
+[17.197s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/ld_library_path_lib.dsv'
+[17.197s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/ld_library_path_lib.sh'
+[17.198s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/bin'
+[17.198s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/lib/pkgconfig/potential_field_planner.pc'
+[17.198s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/lib/python3.10/site-packages'
+[17.198s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/bin'
+[17.199s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.ps1'
+[17.199s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.dsv'
+[17.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.sh'
+[17.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.bash'
+[17.200s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.zsh'
+[17.201s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/potential_field_planner/share/colcon-core/packages/potential_field_planner)
+[17.202s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(potential_field_planner)
+[17.202s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner' for CMake module files
+[17.202s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner' for CMake config files
+[17.202s] Level 1:colcon.colcon_core.shell:create_environment_hook('potential_field_planner', 'cmake_prefix_path')
+[17.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/cmake_prefix_path.ps1'
+[17.203s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/cmake_prefix_path.dsv'
+[17.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/cmake_prefix_path.sh'
+[17.204s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/lib'
+[17.204s] Level 1:colcon.colcon_core.shell:create_environment_hook('potential_field_planner', 'ld_library_path_lib')
+[17.204s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/ld_library_path_lib.ps1'
+[17.204s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/ld_library_path_lib.dsv'
+[17.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/hook/ld_library_path_lib.sh'
+[17.205s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/bin'
+[17.205s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/lib/pkgconfig/potential_field_planner.pc'
+[17.205s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/lib/python3.10/site-packages'
+[17.206s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_planner/bin'
+[17.206s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.ps1'
+[17.207s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.dsv'
+[17.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.sh'
+[17.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.bash'
+[17.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.zsh'
+[17.208s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/potential_field_planner/share/colcon-core/packages/potential_field_planner)
+[25.440s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/Old stuff/potential_field_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/potential_field_controller
+[25.442s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/potential_field_controller -- -j24 -l24
+[28.195s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/potential_field_controller -- -j24 -l24
+[28.197s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/potential_field_controller
+[28.381s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(potential_field_controller)
+[28.382s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/potential_field_controller
+[28.382s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller' for CMake module files
+[28.383s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller' for CMake config files
+[28.383s] Level 1:colcon.colcon_core.shell:create_environment_hook('potential_field_controller', 'cmake_prefix_path')
+[28.383s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/cmake_prefix_path.ps1'
+[28.383s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/cmake_prefix_path.dsv'
+[28.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/cmake_prefix_path.sh'
+[28.384s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/lib'
+[28.384s] Level 1:colcon.colcon_core.shell:create_environment_hook('potential_field_controller', 'ld_library_path_lib')
+[28.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/ld_library_path_lib.ps1'
+[28.384s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/ld_library_path_lib.dsv'
+[28.384s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/ld_library_path_lib.sh'
+[28.385s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/bin'
+[28.385s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/lib/pkgconfig/potential_field_controller.pc'
+[28.385s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/lib/python3.10/site-packages'
+[28.385s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/bin'
+[28.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.ps1'
+[28.386s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.dsv'
+[28.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.sh'
+[28.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.bash'
+[28.387s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.zsh'
+[28.387s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/potential_field_controller/share/colcon-core/packages/potential_field_controller)
+[28.388s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(potential_field_controller)
+[28.388s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller' for CMake module files
+[28.388s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller' for CMake config files
+[28.388s] Level 1:colcon.colcon_core.shell:create_environment_hook('potential_field_controller', 'cmake_prefix_path')
+[28.388s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/cmake_prefix_path.ps1'
+[28.389s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/cmake_prefix_path.dsv'
+[28.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/cmake_prefix_path.sh'
+[28.389s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/lib'
+[28.389s] Level 1:colcon.colcon_core.shell:create_environment_hook('potential_field_controller', 'ld_library_path_lib')
+[28.389s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/ld_library_path_lib.ps1'
+[28.390s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/ld_library_path_lib.dsv'
+[28.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/hook/ld_library_path_lib.sh'
+[28.390s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/bin'
+[28.390s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/lib/pkgconfig/potential_field_controller.pc'
+[28.390s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/lib/python3.10/site-packages'
+[28.390s] Level 1:colcon.colcon_core.environment:checking '/home/ee1g22/ros2_ws/install/potential_field_controller/bin'
+[28.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.ps1'
+[28.391s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.dsv'
+[28.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.sh'
+[28.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.bash'
+[28.392s] INFO:colcon.colcon_core.shell:Creating package script '/home/ee1g22/ros2_ws/install/potential_field_controller/share/potential_field_controller/package.zsh'
+[28.392s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ee1g22/ros2_ws/install/potential_field_controller/share/colcon-core/packages/potential_field_controller)
+[28.392s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[28.393s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[28.393s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[28.393s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[28.568s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[28.568s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[28.568s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[28.568s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[28.569s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[28.569s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[28.569s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ee1g22/ros2_ws/install/local_setup.ps1'
+[28.570s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ee1g22/ros2_ws/install/_local_setup_util_ps1.py'
+[28.571s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ee1g22/ros2_ws/install/setup.ps1'
+[28.572s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ee1g22/ros2_ws/install/local_setup.sh'
+[28.572s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ee1g22/ros2_ws/install/_local_setup_util_sh.py'
+[28.573s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ee1g22/ros2_ws/install/setup.sh'
+[28.574s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ee1g22/ros2_ws/install/local_setup.bash'
+[28.574s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ee1g22/ros2_ws/install/setup.bash'
+[28.575s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ee1g22/ros2_ws/install/local_setup.zsh'
+[28.575s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ee1g22/ros2_ws/install/setup.zsh'

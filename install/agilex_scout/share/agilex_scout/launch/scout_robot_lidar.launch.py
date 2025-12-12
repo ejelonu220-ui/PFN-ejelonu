@@ -1,0 +1,1 @@
+/home/ee1g22/ros2_ws/src/agilex_scout/launch/scout_robot_lidar.launch.py

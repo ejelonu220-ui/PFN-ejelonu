@@ -1,0 +1,69 @@
+[0.033s] Invoking command in '/home/ee1g22/ros2_ws/build/agilex_scout': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/agilex_scout -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/agilex_scout
+[0.472s] -- The C compiler identification is GNU 11.4.0
+[2.475s] -- The CXX compiler identification is GNU 11.4.0
+[3.688s] -- Detecting C compiler ABI info
+[4.167s] -- Detecting C compiler ABI info - done
+[4.174s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.174s] -- Detecting C compile features
+[4.174s] -- Detecting C compile features - done
+[4.176s] -- Detecting CXX compiler ABI info
+[4.557s] -- Detecting CXX compiler ABI info - done
+[4.565s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.565s] -- Detecting CXX compile features
+[4.566s] -- Detecting CXX compile features - done
+[4.567s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.705s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.763s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.791s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.862s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.869s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.869s] -- Added test 'lint_cmake' to check CMake code style
+[4.870s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.873s] -- Added test 'xmllint' to check XML markup files
+[4.875s] -- Configuring done
+[4.876s] -- Generating done
+[4.878s] -- Build files have been written to: /home/ee1g22/ros2_ws/build/agilex_scout
+[4.883s] Invoked command in '/home/ee1g22/ros2_ws/build/agilex_scout' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/agilex_scout -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/agilex_scout
+[4.886s] Invoking command in '/home/ee1g22/ros2_ws/build/agilex_scout': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/agilex_scout -- -j24 -l24
+[4.920s] Invoked command in '/home/ee1g22/ros2_ws/build/agilex_scout' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/agilex_scout -- -j24 -l24
+[4.923s] Invoking command in '/home/ee1g22/ros2_ws/build/agilex_scout': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/agilex_scout
+[4.928s] -- Install configuration: ""
+[4.928s] -- Execute custom install script
+[4.929s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/1_Link.STL
+[4.937s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/2_Link.STL
+[4.943s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/3_Link.STL
+[4.950s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/4_Link.STL
+[4.959s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/mobile_robot_base_link.dae
+[4.968s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/scout_mini_base_link.STL
+[4.979s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/scout_mini_base_link.dae
+[4.985s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/wheel.dae
+[4.993s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/wheel_type1.dae
+[5.001s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/mobile_robot/wheel_type2.dae
+[5.011s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/meshes/sensors/laser_link.stl
+[5.017s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/launch/scout_robot_lidar.launch.py
+[5.025s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/launch/simulate_control_gazebo.launch.py
+[5.037s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/mobile_robot/scout_v2.gazebo
+[5.044s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/mobile_robot/scout_v2.urdf.xacro
+[5.052s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/mobile_robot/scout_wheel_type1.xacro
+[5.062s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/mobile_robot/scout_wheel_type2.xacro
+[5.071s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/robot.urdf.xacro
+[5.078s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/urdf/sensors/os1.urdf
+[5.087s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/rviz/model_display.rviz
+[5.096s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/rviz/real_scout_display.rviz
+[5.106s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/config/ros2_gz_bridge_config.yaml
+[5.115s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/ament_index/resource_index/package_run_dependencies/agilex_scout
+[5.122s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/ament_index/resource_index/parent_prefix_path/agilex_scout
+[5.129s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/environment/ament_prefix_path.sh
+[5.137s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/environment/ament_prefix_path.dsv
+[5.147s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/environment/path.sh
+[5.155s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/environment/path.dsv
+[5.162s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/local_setup.bash
+[5.169s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/local_setup.sh
+[5.177s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/local_setup.zsh
+[5.187s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/local_setup.dsv
+[5.195s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.dsv
+[5.204s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/ament_index/resource_index/packages/agilex_scout
+[5.215s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/cmake/agilex_scoutConfig.cmake
+[5.224s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/cmake/agilex_scoutConfig-version.cmake
+[5.229s] -- Symlinking: /home/ee1g22/ros2_ws/install/agilex_scout/share/agilex_scout/package.xml
+[5.245s] Invoked command in '/home/ee1g22/ros2_ws/build/agilex_scout' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/agilex_scout

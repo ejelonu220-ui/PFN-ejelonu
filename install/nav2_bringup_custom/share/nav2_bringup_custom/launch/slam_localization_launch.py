@@ -1,0 +1,1 @@
+/home/ee1g22/ros2_ws/src/nav2_bringup/launch/slam_localization_launch.py

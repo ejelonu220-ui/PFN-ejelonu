@@ -1,0 +1,8 @@
+source;share/agilex_scout/hook/cmake_prefix_path.ps1
+source;share/agilex_scout/hook/cmake_prefix_path.dsv
+source;share/agilex_scout/hook/cmake_prefix_path.sh
+source;share/agilex_scout/local_setup.bash
+source;share/agilex_scout/local_setup.dsv
+source;share/agilex_scout/local_setup.ps1
+source;share/agilex_scout/local_setup.sh
+source;share/agilex_scout/local_setup.zsh

@@ -1,0 +1,1 @@
+/home/ee1g22/ros2_ws/build/scout_nav2/ament_cmake_core/scout_nav2Config-version.cmake

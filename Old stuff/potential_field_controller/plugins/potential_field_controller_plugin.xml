@@ -1,0 +1,9 @@
+<library path="potential_field_controller_plugin">
+  <class name="potential_field_controller::PotentialFieldController"
+         type="potential_field_controller::PotentialFieldController"
+         base_class_type="nav2_core::Controller">
+    <description>
+      A custom Potential Field controller for Nav2, using attractive forces to the path and repulsive forces from costmap obstacles.
+    </description>
+  </class>
+</library>

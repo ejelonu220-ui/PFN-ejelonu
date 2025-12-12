@@ -1,0 +1,75 @@
+[0.041s] Invoking command in '/home/ee1g22/ros2_ws/build/scout_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/scout_nav2/scout_nav2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/scout_nav2
+[0.415s] -- The C compiler identification is GNU 11.4.0
+[2.353s] -- The CXX compiler identification is GNU 11.4.0
+[3.830s] -- Detecting C compiler ABI info
+[4.312s] -- Detecting C compiler ABI info - done
+[4.319s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.319s] -- Detecting C compile features
+[4.319s] -- Detecting C compile features - done
+[4.322s] -- Detecting CXX compiler ABI info
+[4.755s] -- Detecting CXX compiler ABI info - done
+[4.761s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.761s] -- Detecting CXX compile features
+[4.761s] -- Detecting CXX compile features - done
+[4.764s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.903s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.959s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.983s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.058s] -- Added test 'copyright' to check source files copyright and LICENSE
+[5.062s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.062s] -- Added test 'lint_cmake' to check CMake code style
+[5.062s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.064s] -- Added test 'xmllint' to check XML markup files
+[5.065s] -- Configuring done
+[5.068s] -- Generating done
+[5.070s] -- Build files have been written to: /home/ee1g22/ros2_ws/build/scout_nav2
+[5.076s] Invoked command in '/home/ee1g22/ros2_ws/build/scout_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/scout_nav2/scout_nav2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/scout_nav2
+[5.077s] Invoking command in '/home/ee1g22/ros2_ws/build/scout_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/scout_nav2 -- -j24 -l24
+[5.111s] Invoked command in '/home/ee1g22/ros2_ws/build/scout_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/scout_nav2 -- -j24 -l24
+[5.113s] Invoking command in '/home/ee1g22/ros2_ws/build/scout_nav2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/scout_nav2
+[5.122s] -- Install configuration: ""
+[5.122s] -- Execute custom install script
+[5.122s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/launch/nav2.launch.py
+[5.130s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_airlab.data
+[5.139s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_airlab.pgm
+[5.146s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_airlab.posegraph
+[5.153s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_airlab.yaml
+[5.160s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_hallway.data
+[5.167s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_hallway.pgm
+[5.175s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_hallway.posegraph
+[5.186s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_hallway.yaml
+[5.197s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_longhallway.data
+[5.204s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_longhallway.pgm
+[5.212s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_longhallway.posegraph
+[5.221s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/airlab/map_longhallway.yaml
+[5.228s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/warehouse/map_slam_v1.pgm
+[5.238s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/warehouse/map_slam_v1.png
+[5.244s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/warehouse/map_slam_v2.pgm
+[5.252s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/warehouse/map_slam_v2.yaml
+[5.258s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/warehouse/map_slam_v2_cleaned.png
+[5.264s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/warehouse/warehouse_lidar3d.data
+[5.271s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/maps/warehouse/warehouse_lidar3d.posegraph
+[5.279s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/params/bt_nav2pose.xml
+[5.286s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/params/scout_amcl.yaml
+[5.299s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/params/scout_amcl_old.yaml
+[5.304s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/params/scout_slam_localization.yaml
+[5.313s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/params/sim_lidar2d_amcl.yaml
+[5.321s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/params/sim_lidar3d_amcl.yaml
+[5.330s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/params/sim_slam_localization.yaml
+[5.338s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/rviz/nav2.rviz
+[5.345s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/ament_index/resource_index/package_run_dependencies/scout_nav2
+[5.355s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/ament_index/resource_index/parent_prefix_path/scout_nav2
+[5.362s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/environment/ament_prefix_path.sh
+[5.387s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/environment/ament_prefix_path.dsv
+[5.398s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/environment/path.sh
+[5.408s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/environment/path.dsv
+[5.414s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/local_setup.bash
+[5.422s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/local_setup.sh
+[5.430s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/local_setup.zsh
+[5.438s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/local_setup.dsv
+[5.450s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.dsv
+[5.453s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/ament_index/resource_index/packages/scout_nav2
+[5.462s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/cmake/scout_nav2Config.cmake
+[5.470s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/cmake/scout_nav2Config-version.cmake
+[5.483s] -- Symlinking: /home/ee1g22/ros2_ws/install/scout_nav2/share/scout_nav2/package.xml
+[5.494s] Invoked command in '/home/ee1g22/ros2_ws/build/scout_nav2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/scout_nav2

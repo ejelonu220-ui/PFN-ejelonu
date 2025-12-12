@@ -1,0 +1,55 @@
+[0.031s] Invoking command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/nav2_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/nav2_bringup_custom
+[0.420s] -- The C compiler identification is GNU 11.4.0
+[2.286s] -- The CXX compiler identification is GNU 11.4.0
+[3.196s] -- Detecting C compiler ABI info
+[3.654s] -- Detecting C compiler ABI info - done
+[3.660s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.661s] -- Detecting C compile features
+[3.661s] -- Detecting C compile features - done
+[3.663s] -- Detecting CXX compiler ABI info
+[4.084s] -- Detecting CXX compiler ABI info - done
+[4.090s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.090s] -- Detecting CXX compile features
+[4.091s] -- Detecting CXX compile features - done
+[4.095s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.232s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.291s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.324s] -- Found nav2_common: 1.1.19 (/opt/ros/humble/share/nav2_common/cmake)
+[4.326s] -- Found navigation2: 1.1.19 (/opt/ros/humble/share/navigation2/cmake)
+[4.329s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[10.174s] -- Added test 'copyright' to check source files copyright and LICENSE
+[10.175s] -- Added test 'flake8' to check Python code syntax and style conventions
+[10.178s] -- Added test 'lint_cmake' to check CMake code style
+[10.178s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[10.178s] -- Added test 'xmllint' to check XML markup files
+[10.179s] -- Configuring done
+[10.184s] -- Generating done
+[10.185s] -- Build files have been written to: /home/ee1g22/ros2_ws/build/nav2_bringup_custom
+[10.191s] Invoked command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/ee1g22/ros2_ws/src/nav2_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ee1g22/ros2_ws/install/nav2_bringup_custom
+[10.192s] Invoking command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/nav2_bringup_custom -- -j24 -l24
+[10.226s] Invoked command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/nav2_bringup_custom -- -j24 -l24
+[10.227s] Invoking command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/nav2_bringup_custom
+[10.232s] -- Install configuration: ""
+[10.233s] -- Execute custom install script
+[10.233s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/launch/bringup_launch.py
+[10.245s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/launch/localization_launch.py
+[10.253s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/launch/navigation_launch.py
+[10.260s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/launch/rviz_launch.py
+[10.269s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/launch/slam_launch.py
+[10.278s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/launch/slam_localization_launch.py
+[10.287s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/ament_index/resource_index/package_run_dependencies/nav2_bringup_custom
+[10.295s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/ament_index/resource_index/parent_prefix_path/nav2_bringup_custom
+[10.303s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/environment/ament_prefix_path.sh
+[10.310s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/environment/ament_prefix_path.dsv
+[10.318s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/environment/path.sh
+[10.330s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/environment/path.dsv
+[10.337s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/local_setup.bash
+[10.345s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/local_setup.sh
+[10.354s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/local_setup.zsh
+[10.361s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/local_setup.dsv
+[10.369s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.dsv
+[10.378s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/ament_index/resource_index/packages/nav2_bringup_custom
+[10.388s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/cmake/nav2_bringup_customConfig.cmake
+[10.396s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/cmake/nav2_bringup_customConfig-version.cmake
+[10.403s] -- Symlinking: /home/ee1g22/ros2_ws/install/nav2_bringup_custom/share/nav2_bringup_custom/package.xml
+[10.412s] Invoked command in '/home/ee1g22/ros2_ws/build/nav2_bringup_custom' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/nav2_bringup_custom

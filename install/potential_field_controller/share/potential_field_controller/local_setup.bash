@@ -1,0 +1,1 @@
+/home/ee1g22/ros2_ws/build/potential_field_controller/ament_cmake_environment_hooks/local_setup.bash

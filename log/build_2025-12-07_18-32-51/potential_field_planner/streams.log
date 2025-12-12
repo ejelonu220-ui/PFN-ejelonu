@@ -1,0 +1,49 @@
+[0.010s] Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/potential_field_planner -- -j24 -l24
+[0.048s] [35m[1mConsolidate compiler generated dependencies of target potential_field_planner[0m
+[0.061s] [ 50%] [32mBuilding CXX object CMakeFiles/potential_field_planner.dir/src/potential_field_controller.cpp.o[0m
+[2.844s] In file included from [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:1[m[K:
+[2.844s] [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:[m[K In constructor ‘[01m[Kpotential_field_planner::PotentialFieldController::PotentialFieldController()[m[K’:
+[2.844s] [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:52:36:[m[K [01;35m[Kwarning: [m[K‘[01m[Kpotential_field_planner::PotentialFieldController::tf_buffer_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[2.844s]    52 |   std::shared_ptr<tf2_ros::Buffer> [01;35m[Ktf_buffer_[m[K;
+[2.844s]       |                                    [01;35m[K^~~~~~~~~~[m[K
+[2.844s] [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/include/potential_field_planner/potential_field_controller.hpp:50:50:[m[K [01;35m[Kwarning: [m[K  ‘[01m[Kstd::shared_ptr<nav2_costmap_2d::Costmap2DROS> potential_field_planner::PotentialFieldController::costmap_ros_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[2.844s]    50 |   std::shared_ptr<nav2_costmap_2d::Costmap2DROS> [01;35m[Kcostmap_ros_[m[K;
+[2.844s]       |                                                  [01;35m[K^~~~~~~~~~~~[m[K
+[2.844s] [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:9:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[2.844s]     9 | [01;35m[KPotentialFieldController[m[K::PotentialFieldController()
+[2.844s]       | [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.850s] [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvoid potential_field_planner::PotentialFieldController::getCostAndGradient(double, double, double&, double&)[m[K’:
+[2.850s] [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:121:12:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcost_map_res[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[2.851s]   121 |     double [01;35m[Kcost_map_res[m[K = costmap_->getResolution();
+[2.851s]       |            [01;35m[K^~~~~~~~~~~~[m[K
+[2.852s] [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:[m[K In member function ‘[01m[Kvirtual geometry_msgs::msg::TwistStamped potential_field_planner::PotentialFieldController::computeVelocityCommands(const PoseStamped&, const Twist&, nav2_core::GoalChecker*)[m[K’:
+[2.852s] [01m[K/home/ee1g22/ros2_ws/src/potential_field_planner/src/potential_field_controller.cpp:264:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kvelocity[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.852s]   264 |   [01;35m[Kconst geometry_msgs::msg::Twist & velocity[m[K,
+[2.852s]       |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+[4.282s] [100%] [32m[1mLinking CXX shared library libpotential_field_planner.so[0m
+[4.863s] [100%] Built target potential_field_planner
+[4.873s] Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/ee1g22/ros2_ws/build/potential_field_planner -- -j24 -l24
+[4.882s] Invoking command in '/home/ee1g22/ros2_ws/build/potential_field_planner': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/potential_field_planner
+[4.889s] -- Install configuration: ""
+[4.890s] -- Execute custom install script
+[4.890s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner//plugin.xml
+[4.890s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/plugin.xml
+[4.890s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/ament_index/resource_index/package_run_dependencies/potential_field_planner
+[4.890s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/ament_index/resource_index/parent_prefix_path/potential_field_planner
+[4.890s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/environment/ament_prefix_path.sh
+[4.891s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/environment/ament_prefix_path.dsv
+[4.891s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/environment/path.sh
+[4.891s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/environment/path.dsv
+[4.891s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/local_setup.bash
+[4.891s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/local_setup.sh
+[4.891s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/local_setup.zsh
+[4.891s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/local_setup.dsv
+[4.891s] -- Symlinking: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.dsv
+[4.899s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/ament_index/resource_index/packages/potential_field_planner
+[4.899s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/ament_index/resource_index/nav2_core__pluginlib__plugin/potential_field_planner
+[4.899s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/cmake/potential_field_plannerConfig.cmake
+[4.899s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/cmake/potential_field_plannerConfig-version.cmake
+[4.899s] -- Up-to-date symlink: /home/ee1g22/ros2_ws/install/potential_field_planner/share/potential_field_planner/package.xml
+[4.899s] -- Installing: /home/ee1g22/ros2_ws/install/potential_field_planner/lib/libpotential_field_planner.so
+[4.900s] -- Set runtime path of "/home/ee1g22/ros2_ws/install/potential_field_planner/lib/libpotential_field_planner.so" to ""
+[4.902s] Invoked command in '/home/ee1g22/ros2_ws/build/potential_field_planner' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/ee1g22/ros2_ws/build/potential_field_planner
